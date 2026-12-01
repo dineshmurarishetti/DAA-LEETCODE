@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T03:03:09.428Z",
+  "updatedAt": "2026-12-01T03:03:21.211Z",
   "problems": [
     {
       "frontendId": "169",
@@ -64,6 +64,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "577acebab46bb942762bce1fe78b2e649d9e566d",
           "lastSyncedAt": "2026-12-01T03:02:11.236Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1470",
+      "title": "Shuffle the Array",
+      "slug": "shuffle-the-array",
+      "problemName": "1470-shuffle-the-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/shuffle-the-array/",
+      "folderPath": "1470-shuffle-the-array/",
+      "readmePath": "1470-shuffle-the-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1470-shuffle-the-array.cpp",
+          "path": "1470-shuffle-the-array/1470-shuffle-the-array.cpp",
+          "sha": "b0c4446bccb04eea4f788bd71d074c0691fdce9a",
+          "lastSyncedAt": "2026-12-01T03:03:21.211Z"
         }
       ]
     },
