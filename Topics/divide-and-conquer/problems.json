@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-01T03:06:59.237Z",
+  "updatedAt": "2026-12-01T03:13:11.449Z",
   "problems": [
     {
       "frontendId": "108",
@@ -43,7 +43,7 @@
           "filename": "0169-majority-element.cpp",
           "path": "0169-majority-element/0169-majority-element.cpp",
           "sha": "04581cf5141920a4b17c6efcc524610548db2e15",
-          "lastSyncedAt": "2026-12-01T03:03:54.753Z"
+          "lastSyncedAt": "2026-12-01T03:13:11.449Z"
         }
       ]
     },
