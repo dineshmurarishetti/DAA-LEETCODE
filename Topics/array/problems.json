@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T03:23:38.168Z",
+  "updatedAt": "2026-12-01T03:23:43.661Z",
   "problems": [
     {
       "frontendId": "1",
@@ -323,7 +323,7 @@
           "filename": "1013-partition-array-into-three-parts-with-equal-sum.cpp",
           "path": "1013-partition-array-into-three-parts-with-equal-sum/1013-partition-array-into-three-parts-with-equal-sum.cpp",
           "sha": "bf9d4fb66921d8890ed1b276f8a2fc995927f452",
-          "lastSyncedAt": "2026-12-01T03:14:18.329Z"
+          "lastSyncedAt": "2026-12-01T03:23:43.661Z"
         }
       ]
     },
