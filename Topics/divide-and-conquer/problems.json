@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-01T03:06:39.432Z",
+  "updatedAt": "2026-12-01T03:06:53.072Z",
   "problems": [
     {
       "frontendId": "108",
@@ -44,6 +44,26 @@
           "path": "0169-majority-element/0169-majority-element.cpp",
           "sha": "04581cf5141920a4b17c6efcc524610548db2e15",
           "lastSyncedAt": "2026-12-01T03:03:54.753Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "191",
+      "title": "Number of 1 Bits",
+      "slug": "number-of-1-bits",
+      "problemName": "0191-number-of-1-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-1-bits/",
+      "folderPath": "0191-number-of-1-bits/",
+      "readmePath": "0191-number-of-1-bits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0191-number-of-1-bits.cpp",
+          "path": "0191-number-of-1-bits/0191-number-of-1-bits.cpp",
+          "sha": "5100bbd85c5bd45bb9ea142765207a008231c61b",
+          "lastSyncedAt": "2026-12-01T03:06:53.072Z"
         }
       ]
     },
