@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T03:14:02.690Z",
+  "updatedAt": "2026-12-01T03:14:12.334Z",
   "problems": [
     {
       "frontendId": "1",
@@ -343,7 +343,7 @@
           "filename": "1217-minimum-cost-to-move-chips-to-the-same-position.cpp",
           "path": "1217-minimum-cost-to-move-chips-to-the-same-position/1217-minimum-cost-to-move-chips-to-the-same-position.cpp",
           "sha": "30cac5c1e35ddf3722eaf989791565c9d982e1f8",
-          "lastSyncedAt": "2026-12-01T03:05:16.237Z"
+          "lastSyncedAt": "2026-12-01T03:14:12.334Z"
         }
       ]
     },
