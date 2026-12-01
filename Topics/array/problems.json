@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T03:24:43.771Z",
+  "updatedAt": "2026-12-01T03:24:47.788Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0014-longest-common-prefix.cpp",
           "path": "0014-longest-common-prefix/0014-longest-common-prefix.cpp",
           "sha": "8b3caf850373a4cc8acdbe3cb3e8692c536dec83",
-          "lastSyncedAt": "2026-12-01T03:15:26.338Z"
+          "lastSyncedAt": "2026-12-01T03:24:47.788Z"
         }
       ]
     },
