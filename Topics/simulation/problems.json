@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-01T03:04:05.169Z",
+  "updatedAt": "2026-12-01T03:04:38.109Z",
   "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "0258-add-digits/",
+      "readmePath": "0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0258-add-digits.cpp",
+          "path": "0258-add-digits/0258-add-digits.cpp",
+          "sha": "94844b9a5cb0f94f0fa6447553b51547a379dfc8",
+          "lastSyncedAt": "2026-12-01T03:04:38.109Z"
+        }
+      ]
+    },
     {
       "frontendId": "657",
       "title": "Robot Return to Origin",
