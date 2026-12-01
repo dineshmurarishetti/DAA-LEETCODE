@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T03:15:15.149Z",
+  "updatedAt": "2026-12-01T03:15:18.987Z",
   "problems": [
     {
       "frontendId": "190",
@@ -23,7 +23,7 @@
           "filename": "0190-reverse-bits.cpp",
           "path": "0190-reverse-bits/0190-reverse-bits.cpp",
           "sha": "51d626a41dfb1be0638c88f7621c8bff75aba1c5",
-          "lastSyncedAt": "2026-12-01T03:06:59.237Z"
+          "lastSyncedAt": "2026-12-01T03:15:18.987Z"
         }
       ]
     },
