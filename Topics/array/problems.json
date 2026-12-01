@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T03:24:53.104Z",
+  "updatedAt": "2026-12-01T03:24:57.290Z",
   "problems": [
     {
       "frontendId": "1",
@@ -203,7 +203,7 @@
           "filename": "0561-array-partition.cpp",
           "path": "0561-array-partition/0561-array-partition.cpp",
           "sha": "11b005132bd48032d1c04ad3e00a737fa13e0e44",
-          "lastSyncedAt": "2026-12-01T03:15:36.154Z"
+          "lastSyncedAt": "2026-12-01T03:24:57.290Z"
         }
       ]
     },
