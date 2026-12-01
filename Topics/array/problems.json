@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T03:07:21.673Z",
+  "updatedAt": "2026-12-01T03:07:27.879Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "839b0fa7e1ed7ab4133179f20e925191ea8f6766",
           "lastSyncedAt": "2026-12-01T03:04:26.694Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "0561-array-partition/",
+      "readmePath": "0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0561-array-partition.cpp",
+          "path": "0561-array-partition/0561-array-partition.cpp",
+          "sha": "11b005132bd48032d1c04ad3e00a737fa13e0e44",
+          "lastSyncedAt": "2026-12-01T03:07:27.879Z"
         }
       ]
     },
