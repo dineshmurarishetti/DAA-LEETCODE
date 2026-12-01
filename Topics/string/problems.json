@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T03:14:07.834Z",
+  "updatedAt": "2026-12-01T03:14:38.806Z",
   "problems": [
     {
       "frontendId": "14",
@@ -123,7 +123,7 @@
           "filename": "0942-di-string-match.cpp",
           "path": "0942-di-string-match/0942-di-string-match.cpp",
           "sha": "c203471587620461550641137e568452b0c8348f",
-          "lastSyncedAt": "2026-12-01T03:05:53.656Z"
+          "lastSyncedAt": "2026-12-01T03:14:38.806Z"
         }
       ]
     },
