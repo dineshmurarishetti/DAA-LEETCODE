@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-01T03:24:37.319Z",
+  "updatedAt": "2026-12-01T03:24:40.463Z",
   "problems": [
     {
       "frontendId": "108",
@@ -63,7 +63,7 @@
           "filename": "0190-reverse-bits.cpp",
           "path": "0190-reverse-bits/0190-reverse-bits.cpp",
           "sha": "51d626a41dfb1be0638c88f7621c8bff75aba1c5",
-          "lastSyncedAt": "2026-12-01T03:15:18.987Z"
+          "lastSyncedAt": "2026-12-01T03:24:40.463Z"
         }
       ]
     },
