@@ -5,7 +5,7 @@
     "name": "Polygons",
     "tagId": "122071"
   },
-  "updatedAt": "2026-12-01T03:14:27.823Z",
+  "updatedAt": "2026-12-01T03:23:52.483Z",
   "problems": [
     {
       "frontendId": "976",
@@ -23,7 +23,7 @@
           "filename": "0976-largest-perimeter-triangle.cpp",
           "path": "0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.cpp",
           "sha": "9876760f782298c1d10a211f9e14e3270a646945",
-          "lastSyncedAt": "2026-12-01T03:14:27.823Z"
+          "lastSyncedAt": "2026-12-01T03:23:52.483Z"
         }
       ]
     }
