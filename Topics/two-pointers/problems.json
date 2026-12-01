@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T03:04:26.694Z",
+  "updatedAt": "2026-12-01T03:05:53.656Z",
   "problems": [
     {
       "frontendId": "189",
@@ -44,6 +44,26 @@
           "path": "0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "839b0fa7e1ed7ab4133179f20e925191ea8f6766",
           "lastSyncedAt": "2026-12-01T03:04:26.694Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "942",
+      "title": "DI String Match",
+      "slug": "di-string-match",
+      "problemName": "0942-di-string-match",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/di-string-match/",
+      "folderPath": "0942-di-string-match/",
+      "readmePath": "0942-di-string-match/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0942-di-string-match.cpp",
+          "path": "0942-di-string-match/0942-di-string-match.cpp",
+          "sha": "c203471587620461550641137e568452b0c8348f",
+          "lastSyncedAt": "2026-12-01T03:05:53.656Z"
         }
       ]
     }
