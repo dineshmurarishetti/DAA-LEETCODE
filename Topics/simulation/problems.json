@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-01T03:13:50.599Z",
+  "updatedAt": "2026-12-01T03:22:44.506Z",
   "problems": [
     {
       "frontendId": "258",
@@ -43,7 +43,7 @@
           "filename": "0657-robot-return-to-origin.cpp",
           "path": "0657-robot-return-to-origin/0657-robot-return-to-origin.cpp",
           "sha": "23dd9629934b1abf1200da530a86d101c8304a1a",
-          "lastSyncedAt": "2026-12-01T03:13:22.205Z"
+          "lastSyncedAt": "2026-12-01T03:22:44.506Z"
         }
       ]
     }
