@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T03:05:23.756Z",
+  "updatedAt": "2026-12-01T03:05:30.555Z",
   "problems": [
     {
       "frontendId": "169",
@@ -104,6 +104,26 @@
           "path": "0605-can-place-flowers/0605-can-place-flowers.cpp",
           "sha": "3e272b57663c8c17863d514d02a603dd1e5d2183",
           "lastSyncedAt": "2026-12-01T03:04:59.515Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1005",
+      "title": "Maximize Sum Of Array After K Negations",
+      "slug": "maximize-sum-of-array-after-k-negations",
+      "problemName": "1005-maximize-sum-of-array-after-k-negations",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-sum-of-array-after-k-negations/",
+      "folderPath": "1005-maximize-sum-of-array-after-k-negations/",
+      "readmePath": "1005-maximize-sum-of-array-after-k-negations/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1005-maximize-sum-of-array-after-k-negations.cpp",
+          "path": "1005-maximize-sum-of-array-after-k-negations/1005-maximize-sum-of-array-after-k-negations.cpp",
+          "sha": "7b93e41fcaabbde7098f6e4bd2a584573b106090",
+          "lastSyncedAt": "2026-12-01T03:05:30.555Z"
         }
       ]
     },
