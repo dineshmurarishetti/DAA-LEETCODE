@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T03:13:11.449Z",
+  "updatedAt": "2026-12-01T03:15:05.237Z",
   "problems": [
     {
       "frontendId": "1",
@@ -103,7 +103,7 @@
           "filename": "1763-longest-nice-substring.cpp",
           "path": "1763-longest-nice-substring/1763-longest-nice-substring.cpp",
           "sha": "d84d6d3c23b4be279979b140c7fe0ccc81eb4f66",
-          "lastSyncedAt": "2026-12-01T03:06:39.432Z"
+          "lastSyncedAt": "2026-12-01T03:15:05.237Z"
         }
       ]
     }
